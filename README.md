@@ -1,16 +1,99 @@
-# React + Vite
+# 📚 Bookly — Discover Your Next Favorite Book
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Bookly** is a modern and interactive book discovery platform designed to help readers explore books, discover new authors, and build their personal reading collection.
 
-Currently, two official plugins are available:
+Whether you're looking for your next favorite book or exploring different literary categories, Bookly makes discovering books simple and enjoyable.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 **Live Demo:** https://bookly-omega-six.vercel.app/
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 📖 **Book Discovery:** Explore a wide collection of books across different categories.
+- 🔍 **Search & Explore:** Discover books and explore available content.
+- 📚 **Book Details:** View detailed information about books and their authors.
+- 👤 **Author Profiles:** Explore author information and related works.
+- ❤️ **Favorites:** Save your favorite books and manage your personal collection.
+- 🔐 **Authentication:** Login and registration functionality with protected routes.
+- 🗂️ **Categories:** Browse books by genre and literary categories.
+- 💾 **Local Storage:** Keep your favorite books saved between visits.
+- 📱 **Responsive Design:** Enjoy a smooth experience across different screen sizes.
 
-## Expanding the ESLint configuration
+## 🖼️ Screenshots
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+<!-- Add your 4 project screenshots here -->
+
+| Home Page | Categories |
+|:---:|:---:|
+| ![Home Page](screenshots/home.png) | ![Categories](screenshots/categories.png) |
+
+| Book Details | Favorites |
+|:---:|:---:|
+| ![Book Details](screenshots/book-details.png) | ![Favorites](screenshots/favorites.png) |
+
+## 🛠️ Tech Stack
+
+- **React.js** — Building interactive user interfaces.
+- **Vite** — Fast development and build tooling.
+- **Tailwind CSS** — Utility-first styling.
+- **React Router DOM** — Client-side routing and navigation.
+- **Context API** — Global state management.
+- **Axios** — API requests and data fetching.
+- **Formik & Yup** — Form handling and validation.
+- **React Slick** — Interactive category sliders.
+- **React Toastify** — Notifications and user feedback.
+- **Font Awesome** — Icons.
+
+## 🌐 APIs
+
+- **Open Library API** — Book information, authors, and book covers.
+- **SHLF API** — Book categories and tags.
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/mohamedsaleh445/Bookly.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd Bookly
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL provided by Vite in your browser.
+
+## 📦 Build for Production
+
+```bash
+npm run build
+```
+
+To preview the production build locally:
+
+```bash
+npm run preview
+```
+
+## 🎯 Project Goals
+
+Bookly was built as a practical React project to apply modern frontend development concepts, including component-based architecture, state management, API integration, routing, authentication flows, and responsive UI development.
+
+---
+
+**Built with ❤️ using React.js**
+
+**Developed by Mohamed Saleh**
