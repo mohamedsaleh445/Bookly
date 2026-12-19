@@ -9,15 +9,20 @@ export default function Cards({ catselcted }) {
     const { myfavourite, addfavourite, removefavourite } = useContext(favourite)
 
     async function getBooks(catselcted) {
+
         try {
             const subject = catselcted.trim().toLowerCase();
             const { data } = await axios.get(`https://openlibrary.org/subjects/${subject}.json`)
             const res = data.works
+            console.log("Request URL:", `https://openlibrary.org/subjects/${catselcted}.json`);
+            console.log("Response:", data);
             setcards(res || [])
             // console.log(res);
             return res
         } catch (error) {
-            console.log("Books API Error:", error);
+            console.log("Error message:", error.message);
+            console.log("Error code:", error.code);
+            console.log("Error response:", error.response);
         }
     }
 
