@@ -10,13 +10,14 @@ export default function Cards({ catselcted }) {
 
     async function getBooks(catselcted) {
         try {
-            const { data } = await axios.get(`https://openlibrary.org/subjects/${catselcted}.json`)
+            const subject = catselcted.trim().toLowerCase();
+            const { data } = await axios.get(`https://openlibrary.org/subjects/${subject}.json`)
             const res = data.works
-            setcards(res)
+            setcards(res || [])
             // console.log(res);
             return res
         } catch (error) {
-            console.log(error);
+            console.log("Books API Error:", error);
         }
     }
 

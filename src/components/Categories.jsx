@@ -51,9 +51,9 @@ export default function Categories() {
                     <div className="slider-container">
                         <Slider {...settings}>
                             {category.map((cat) => (
-                                <button onClick={() => getcategoryname(cat.label)} key={cat.works}
+                                <button onClick={() => getcategoryname(cat.slug)} key={cat.works}
                                     className="border-2 hover:border-white border-[var(--maincolor)] text-wrap text-center rounded-xl p-2 
-                                hover:bg-[var(--maincolor)] hover:text-white transition" >{cat.label}</button>
+                                hover:bg-[var(--maincolor)] hover:text-white transition" >{cat.slug}</button>
                             ))}
                         </Slider>
                     </div>
