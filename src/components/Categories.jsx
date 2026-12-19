@@ -6,7 +6,7 @@ import SliderImport from "react-slick";
 export default function Categories() {
     const Slider = SliderImport.default ?? SliderImport;
     const [category, setcategory] = useState([])
-    const [choosecat, setchoosecat] = useState('art')
+    const [choosecat, setchoosecat] = useState('bestseller')
 
     const settings = {
         dots: true,
