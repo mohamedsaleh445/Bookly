@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root{
+--maincolor:#214F43 ;
+--background:#F9F3E9   ;
+--secondcolor:#c96545;
+--sagecolor:#DDE0C9;
+--sandcolor:#EDE2D1;
+--textkcolor:#292e2B;
+
+
+}
+body{
+background-color: var(--background);
+}
+.sidemenu{
+    @apply w-60 mainbg fixed top-20 shadow-2xl z-50 shadow-black 
+    transition-transform duration-300 ease-in-out rounded-2xl
+    
+}
+.herobg{
+    background-image: url(./assets/hero.jpg);
+    background-size: cover;
+    background-position: bottom;
+}
+.mainbg{
+    @apply bg-[var(--background)]
+}
+.herotext{
+    @apply capitalize lg:text-5xl text-4xl font-bold text-[var(--maincolor)] my-2
+}
+.maintext{
+    @apply capitalize text-2xl font-bold text-[var(--maincolor)]
+}
+.secondtext{
+    @apply capitalize text-xl font-semibold text-[var(--maincolor)] text-center
+}
+.thirdtext{
+    @apply capitalize text-gray-600
+}
+.mainbtn{
+    @apply px-8 py-2 bg-[var(--maincolor)] rounded-3xl text-white capitalize hover:bg-[var(--sandcolor)] transition hover:text-black hover:shadow-lg hover:border hover:border-[var(--maincolor)]
+}
+.secondbtn{
+    @apply capitalize shadow-lg py-2 px-8 rounded-2xl hover:bg-[var(--maincolor)] hover:text-white transition
+}
+.thirdbtn{
+    @apply px-6 lg:px-8 py-2 bg-[var(--secondcolor)] rounded-3xl text-white capitalize hover:bg-[var(--maincolor)] transition hover:shadow-lg 
+}
+.footerlinks li{
+    @apply flex justify-between  px-10 text-center py-1
+}
+.footer span{
+    @apply text-green-700 bg-[var(--sagecolor)] rounded-full p-2 mx-2 text-2xl
+}
+
+.footer , footer p{
+    @apply mb-5
+}
+
+.footer h1{
+    @apply font-bold text-lg text-green-900
+}
+.footer li, footer li p{
+    @apply text-green-900 font-semibold
+}
+.card{
+    @apply border shadow-xl  py-5 my-5 rounded-xl capitalize hover:shadow-2xl transition duration-500 m-2
+}
+.card h1 ,.card span{
+    @apply text-[var(--maincolor)] lg:text-xl font-bold
+}
+.login{
+    @apply  min-h-52 flex justify-center items-center pt-20 
+}
+    .input{
+        @apply rounded-xl py-1.5 border-2 border-gray-400 focus:border-green-600 focus:outline-none
+    }
